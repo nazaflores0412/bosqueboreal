@@ -93,10 +93,10 @@
 }
 
 #intro{
-  width: 100%vh;
+  width: 100%;
   height: 300px;
   margin: 10px;
-  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQttDLuCVugJ3tKmYebmXoE45lRAnb0Jaj4HA&s");
+  background-image: url("img/inicio.jpg");
   background-size: cover;
   background-repeat: no-repeat;
   background-position: center;
@@ -104,10 +104,10 @@
 }
  
 #local{
-  width: 100%vh;
+  width: 100%;
   height: 300px;
   margin: 10px;
-  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-9zWnA8c5h3Vf-inOrz9x4Cu55VRbI-2ojA&s");
+  background-image: url("img/localizacion.jpg");
   background-size: cover;
   background-repeat: no-repeat;
   background-position: center;
@@ -115,10 +115,10 @@
 }
 
 #Hidro{
-  width: 100%vh;
+  width: 100%;
   height: 300px;
   margin: 10px;
-  background-image: url("https://lenincardozoparra.wordpress.com/wp-content/uploads/2010/12/024a0-climaenlosbosquesboreales0lenincardozo.jpg");
+  background-image: url("img/hidrogafia.jpg");
    background-size: cover;
   background-repeat: no-repeat;
   background-position: center;
@@ -127,7 +127,7 @@
 
 
 #flor{
-  width: 100%vh;
+  width: 100%;
   height: 300px;
   margin: 10px;
   background-image: url("https://lenincardozoparra.wordpress.com/wp-content/uploads/2010/12/c8a56-bosquesborealesconiferaslenincardozo.jpg");
@@ -139,10 +139,10 @@
 
 
 #fauna{
-  width: 100%vh;
+  width: 100%;
   height: 300px;
   margin: 10px;
-  background-image: url("https://es.greenpeace.org/es/wp-content/uploads/sites/3/2017/10/a5ce2077-gp0stqmov_medium_res-500x0-c-default.jpg");
+  background-image: url("/img/zorro.jpg");
   background-size: cover;
   background-repeat: no-repeat;
   background-position: center;
@@ -151,7 +151,7 @@
 
 
 #datos{
-  width: 100%vh;
+  width: 100%;
   height: 300px;
   margin: 10px;
   background-image: url("https://es.greenpeace.org/es/wp-content/uploads/sites/3/2017/10/2625ab15-gp03qto_pressmedia-1200x630-c-default.jpg");
@@ -175,10 +175,10 @@
 
 
 #relieve{
-  width: 100%vh;
+  width: 100%;
   height: 300px;
   margin: 10px;
-  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoGCtEe7hlSRwa6JVqnX8J2BK-w9ZBTPb48g&s");
+  background-image: url("img/bosque.jpg");
   background-size: cover;
   background-repeat: no-repeat;
   background-position: center;
